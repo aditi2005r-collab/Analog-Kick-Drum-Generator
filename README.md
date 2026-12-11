@@ -59,3 +59,10 @@ https://www.youtube.com/watch?v=yz37Yz315eU
 
 Credit for the original reference design belongs
 to its respective creator.
+## Circuit Diagram
+
+![Circuit Diagram](CIRCUIT-DIAGRAM.png)
+
+## Simulation Output
+
+![Simulation Output](SIMULATION-OUTPUT.png)
